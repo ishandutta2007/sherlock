@@ -16,6 +16,7 @@ Linktree
 ObservableHQ
 Odysee
 PCGamer
+Pychess
 Rarible
 Realmeye
 Reddit
