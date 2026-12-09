@@ -1,16 +1,16 @@
-APClips
 Airliners
 AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
+Audiojungle
+Championat
 Chatujme.cz
 Codolio
 DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
-GitBook
 Hashnode
 Hubski
 Instapaper
@@ -32,6 +32,7 @@ Trakt
 TryHackMe
 Velomania
 Vero
+Wikipedia
 YandexMusic
 authorSTREAM
 dailykos
@@ -41,5 +42,5 @@ igromania
 interpals
 mercadolivre
 opennet
+phpRU
 social.tchncs.de
-xHamster
