@@ -4,7 +4,7 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Blogger
+BabyRu
 Championat
 Chatujme.cz
 Codolio
@@ -34,7 +34,6 @@ Spotify
 Trakt
 TryHackMe
 Velomania
-Venmo
 Vero
 Wikipedia
 YandexMusic
@@ -46,4 +45,6 @@ igromania
 interpals
 mercadolivre
 opennet
+phpRU
 social.tchncs.de
+xHamster
