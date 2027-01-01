@@ -17,7 +17,7 @@ Instapaper
 Kongregate
 Linktree
 Memrise
-Minecraft
+NitroType
 ObservableHQ
 Odysee
 OurDJTalk
@@ -36,6 +36,7 @@ TryHackMe
 Velomania
 Vero
 Wikipedia
+WordPress
 YandexMusic
 authorSTREAM
 dailykos
